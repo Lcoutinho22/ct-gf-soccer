@@ -1,679 +1,800 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CT G.F - Centro De Treinamento</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link rel="stylesheet" href="./css/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#060607">
+  <title>CT GF Tubarão | Treinamento Funcional com Gabriel Mineiro</title>
+  <meta name="description" content="Conheça as modalidades, horários, atletas e patrocinadores do CT GF Tubarão. Agende sua aula experimental com Gabriel Mineiro.">
+  <link rel="icon" href="assets/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
 </head>
-<body>
-    <nav class="navbar">
-        <div class="container">
-            <div class="nav-content">
-                <img src="./image/Gemini_Generated_Image_x76iz2x76iz2x76i.png" alt="Logo" class="nav-logo">
-                <ul class="nav-menu">
-                    <li><a href="#hero">Início</a></li>
-                    <li><a href="#sobre">Sobre</a></li>
-                    <li><a href="#modalidades">Modalidades</a></li>
-                    <li><a href="#planos">Planos</a></li>
-                    <li><a href="#feedbacks">Feedbacks</a></li>
-                    <li><a href="#patrocinadores">Parceiros</a></li>
-                </ul>
-                <button class="nav-toggle" id="navToggle">
-                    <span></span>
-                    <span></span>
-                    <span></span>
+<body id="inicio">
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header" id="header">
+    <div class="wrap bar">
+      <a class="brand" href="#inicio" aria-label="CT GF Tubarão — Início">
+        <img src="assets/logo.jpg" alt="CT GF Tubarão" width="76" height="76">
+      </a>
+
+      <nav id="nav" aria-label="Principal">
+        <span class="nav-indicator" aria-hidden="true"></span>
+        <a href="#inicio" class="active" aria-current="location">Início</a>
+        <a href="#ct">O CT</a>
+        <a href="#modalidades">Modalidades</a>
+        <a href="#horarios">Horários</a>
+        <a href="#atletas">Atletas</a>
+        <a href="#patrocinadores">Patrocinadores</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn--ghost btn--sm contact" href="https://wa.me/5532999688766?text=Ol%C3%A1%21%20Quero%20conhecer%20o%20CT%20GF%20Tubar%C3%A3o." target="_blank" rel="noopener">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21.6 11.8a9.6 9.6 0 0 1-14.2 8.5L2 21.8l1.5-5.2a9.6 9.6 0 1 1 18.1-4.8Z"/><path stroke="none" fill="currentColor" d="M7.3 6.9Q8.5 5.9 9.2 7l1.1 2.4q.2.5-1 1.7 1 2.3 3.9 3.5l1.3-1.5q.4-.3 3.1 1.2c.5.4-.1 2-1 2.6-2.4 1.6-7.5-1.9-9.4-5.3q-1.7-3 0-4.7"/></svg>
+          <span>Fale conosco</span>
+        </a>
+        <button id="menu" class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+          <span class="menu-lines" aria-hidden="true">
+            <i></i>
+            <i></i>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" aria-label="Destaques do CT">
+      <div class="hero-stage" aria-hidden="true">
+        <figure class="hero-shot is-active" data-shot="0">
+          <img fetchpriority="high" src="assets/treino.jpg" alt="" width="1860" height="845">
+        </figure>
+        <figure class="hero-shot hero-shot--square" data-shot="1">
+          <img src="assets/soccer.jpg" alt="" width="623" height="623">
+        </figure>
+        <figure class="hero-shot hero-shot--square" data-shot="2">
+          <img src="assets/corrida.jpg" alt="" width="623" height="623">
+        </figure>
+        <div class="hero-scrim"></div>
+        <div class="hero-glow"></div>
+      </div>
+
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow hero-stagger" style="--stagger: 0">
+            <span class="eyebrow-mark" aria-hidden="true"></span>
+            <span>Centro de Treinamento · Gabriel Mineiro</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="line-mask"><span class="line-reveal" style="--stagger: 1">Sua evolução</span></span>
+            <span class="line-mask"><span class="line-reveal accent" style="--stagger: 2">começa aqui.</span></span>
+          </h1>
+
+          <div class="hero-summary-wrap hero-stagger" style="--stagger: 3">
+            <p id="summary" aria-live="polite">Treinamento funcional e preparação física com Gabriel Mineiro, do iniciante ao atleta.</p>
+          </div>
+
+          <div class="actions hero-stagger" style="--stagger: 4">
+            <button class="btn btn--primary" id="heroBook" data-book="">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21.6 11.8a9.6 9.6 0 0 1-14.2 8.5L2 21.8l1.5-5.2a9.6 9.6 0 1 1 18.1-4.8Z"/><path stroke="none" fill="currentColor" d="M7.3 6.9Q8.5 5.9 9.2 7l1.1 2.4q.2.5-1 1.7 1 2.3 3.9 3.5l1.3-1.5q.4-.3 3.1 1.2c.5.4-.1 2-1 2.6-2.4 1.6-7.5-1.9-9.4-5.3q-1.7-3 0-4.7"/></svg>
+              <span>Agendar aula experimental</span>
+              <svg class="btn-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            </button>
+            <a class="btn btn--outline" href="#horarios">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4m8-4v4M8 14h1m3 0h1m3 0h1M8 17h1m3 0h1"/></svg>
+              <span>Ver horários</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-dock hero-stagger" style="--stagger: 5">
+          <div class="dock-nav">
+            <button class="icon-btn" aria-label="Destaque anterior" id="prev">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg>
+            </button>
+            <button class="icon-btn" aria-label="Próximo destaque" id="next">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg>
+            </button>
+          </div>
+
+          <div class="dock-progress">
+            <strong id="index">01</strong>
+            <div class="track" aria-hidden="true"><i id="trackBar"></i></div>
+            <span class="dock-total">03</span>
+          </div>
+
+          <div class="dock-caption-wrap">
+            <span class="dock-dot" aria-hidden="true"></span>
+            <span id="caption">Treinamento funcional</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-label="Especialidades do CT GF Tubarão">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>Funcional Geral</span>
+          <span>Funcional Feminino</span>
+          <span>Funcional Soccer</span>
+          <span>Funcional Kids</span>
+          <span>Mobilidade</span>
+          <span>Corrida</span>
+          <span>Treino VIP</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>Funcional Geral</span>
+          <span>Funcional Feminino</span>
+          <span>Funcional Soccer</span>
+          <span>Funcional Kids</span>
+          <span>Mobilidade</span>
+          <span>Corrida</span>
+          <span>Treino VIP</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- O CT -->
+    <section class="section" id="ct">
+      <div class="wrap about-grid">
+        <figure class="editorial-frame" data-reveal="clip">
+          <img loading="lazy" src="assets/turma.jpg" alt="Treino funcional em grupo no CT GF Tubarão" width="623" height="623">
+          <figcaption class="frame-badge">
+            <span class="badge-dot" aria-hidden="true"></span>
+            <span>Turmas acompanhadas · Execução assistida</span>
+          </figcaption>
+        </figure>
+
+        <div class="about-copy" data-reveal>
+          <div class="eyebrow">
+            <span class="eyebrow-mark" aria-hidden="true"></span>
+            <span>O CT GF Tubarão</span>
+          </div>
+          <h2>Treino em grupo.<br><em>Ritmo individual.</em></h2>
+          <p class="lead">Na mesma aula, uma pessoa aprende o primeiro agachamento e outra já treina com carga. Gabriel Mineiro acompanha cada execução e ajusta o desafio para quem está na turma.</p>
+          <p>Quer voltar a treinar, correr sua primeira prova ou ganhar velocidade em campo? Conte seu objetivo ao professor para escolher por onde começar.</p>
+
+          <dl class="metrics-row">
+            <div>
+              <dt>Modalidades</dt>
+              <dd>07</dd>
+            </div>
+            <div>
+              <dt>Turnos</dt>
+              <dd>05h–20h</dd>
+            </div>
+            <div>
+              <dt>Acompanhamento</dt>
+              <dd>100%</dd>
+            </div>
+          </dl>
+
+          <div class="section-cta">
+            <button class="btn btn--primary" data-book="">
+              <span>Quero conhecer o CT</span>
+              <svg class="btn-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODALIDADES -->
+    <section id="modalidades" class="section section--band">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div>
+            <div class="eyebrow">
+              <span class="eyebrow-mark" aria-hidden="true"></span>
+              <span>Modalidades</span>
+            </div>
+            <h2>Escolha <em>seu treino</em></h2>
+          </div>
+          <p class="section-note">Do condicionamento geral à preparação específica para corrida e futebol, com adaptação de carga e ritmo em cada sessão.</p>
+        </div>
+
+        <div class="training-grid">
+          <div class="accordion" id="trainingAccordion" data-reveal>
+            <article class="acc-item is-open" data-index="0" data-photo="forca" data-tag="FORÇA & FÔLEGO">
+              <h3>
+                <button class="acc-trigger" type="button" aria-expanded="true" aria-controls="mod-panel-0" id="mod-btn-0">
+                  <span class="acc-num">01</span>
+                  <span class="acc-title">Funcional geral</span>
+                  <span class="acc-plus" aria-hidden="true"></span>
                 </button>
-            </div>
-        </div>
-    </nav>
+              </h3>
+              <div class="acc-panel" id="mod-panel-0" role="region" aria-labelledby="mod-btn-0">
+                <div class="acc-body">
+                  <p>Para quem quer ganhar força e fôlego. Você combina exercícios com o peso do corpo, cordas e cargas ajustadas ao seu nível.</p>
+                  <button class="text-link" type="button" data-book="0">
+                    <span>Tenho interesse</span>
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+                  </button>
+                </div>
+              </div>
+            </article>
 
-    <section class="hero" id="hero">
-        <div class="hero-background"></div>
-        <div class="container">
-            <div class="hero-content">
-                <h1 class="hero-title">
-                    <span class="hero-title-line">DESPERTE SEU</span>
-                    <span class="hero-title-line highlight">PODER INTERIOR</span>
-                </h1>
-                <p class="hero-subtitle">
-                    Treino funcional de alta performance para transformar seu corpo e sua mente.
-                </p>
-                <a href="https://wa.me/5532999688766?text=Quero%20treinar%20na%20CT%20G.F!" class="btn-cta" target="_blank">Quero Treinar Agora!</a>
+            <article class="acc-item" data-index="1" data-photo="turma" data-tag="FORÇA & RESISTÊNCIA">
+              <h3>
+                <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="mod-panel-1" id="mod-btn-1">
+                  <span class="acc-num">02</span>
+                  <span class="acc-title">Funcional feminino</span>
+                  <span class="acc-plus" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="acc-panel" id="mod-panel-1" role="region" aria-labelledby="mod-btn-1">
+                <div class="acc-body">
+                  <p>Treino em grupo para mulheres, com exercícios de força, equilíbrio e resistência no ritmo de cada aluna.</p>
+                  <button class="text-link" type="button" data-book="1">
+                    <span>Tenho interesse</span>
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="acc-item" data-index="2" data-photo="soccer" data-tag="POTÊNCIA EM CAMPO">
+              <h3>
+                <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="mod-panel-2" id="mod-btn-2">
+                  <span class="acc-num">03</span>
+                  <span class="acc-title">Funcional Soccer</span>
+                  <span class="acc-plus" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="acc-panel" id="mod-panel-2" role="region" aria-labelledby="mod-btn-2">
+                <div class="acc-body">
+                  <p>Arrancadas, mudanças de direção e exercícios de potência. Gabriel adapta a preparação à sua posição em campo.</p>
+                  <button class="text-link" type="button" data-book="2">
+                    <span>Tenho interesse</span>
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="acc-item" data-index="3" data-photo="turma" data-tag="AGILIDADE & COORDENAÇÃO">
+              <h3>
+                <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="mod-panel-3" id="mod-btn-3">
+                  <span class="acc-num">04</span>
+                  <span class="acc-title">Funcional Kids</span>
+                  <span class="acc-plus" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="acc-panel" id="mod-panel-3" role="region" aria-labelledby="mod-btn-3">
+                <div class="acc-body">
+                  <p>Circuitos e brincadeiras para desenvolver equilíbrio, coordenação e agilidade. Consulte a equipe sobre as faixas etárias.</p>
+                  <button class="text-link" type="button" data-book="3">
+                    <span>Tenho interesse</span>
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="acc-item" data-index="4" data-photo="forca" data-tag="CONTROLE & AMPLITUDE">
+              <h3>
+                <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="mod-panel-4" id="mod-btn-4">
+                  <span class="acc-num">05</span>
+                  <span class="acc-title">Alongamento e mobilidade</span>
+                  <span class="acc-plus" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="acc-panel" id="mod-panel-4" role="region" aria-labelledby="mod-btn-4">
+                <div class="acc-body">
+                  <p>Movimentos guiados para trabalhar a amplitude e o controle do corpo, dos ombros aos tornozelos.</p>
+                  <button class="text-link" type="button" data-book="4">
+                    <span>Tenho interesse</span>
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="acc-item" data-index="5" data-photo="corrida" data-tag="BASE PARA PROVAS">
+              <h3>
+                <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="mod-panel-5" id="mod-btn-5">
+                  <span class="acc-num">06</span>
+                  <span class="acc-title">Preparação para corrida</span>
+                  <span class="acc-plus" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="acc-panel" id="mod-panel-5" role="region" aria-labelledby="mod-btn-5">
+                <div class="acc-body">
+                  <p>Fortalecimento de pernas, quadril e tronco para manter a estabilidade da passada, dos primeiros quilômetros à meia maratona.</p>
+                  <button class="text-link" type="button" data-book="5">
+                    <span>Tenho interesse</span>
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="acc-item" data-index="6" data-photo="forca" data-tag="AGENDA INDIVIDUAL">
+              <h3>
+                <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="mod-panel-6" id="mod-btn-6">
+                  <span class="acc-num">07</span>
+                  <span class="acc-title">Treino VIP</span>
+                  <span class="acc-plus" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="acc-panel" id="mod-panel-6" role="region" aria-labelledby="mod-btn-6">
+                <div class="acc-body">
+                  <p>Atendimento personalizado com Gabriel Mineiro. Combine o horário e defina o foco das sessões diretamente com o treinador.</p>
+                  <button class="text-link" type="button" data-book="6">
+                    <span>Tenho interesse</span>
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="mode-stage-wrap" data-reveal="clip">
+            <div class="mode-stage">
+              <img class="mode-img is-active" data-key="forca" src="assets/forca.jpg" alt="Treinamento de força e condicionamento no CT GF Tubarão" width="623" height="623" loading="lazy">
+              <img class="mode-img" data-key="turma" src="assets/turma.jpg" alt="Treino em grupo no CT GF Tubarão" width="623" height="623" loading="lazy">
+              <img class="mode-img" data-key="soccer" src="assets/soccer.jpg" alt="Treino Funcional Soccer em campo" width="623" height="623" loading="lazy">
+              <img class="mode-img" data-key="corrida" src="assets/corrida.jpg" alt="Atletas em preparação para corrida" width="623" height="623" loading="lazy">
+              <div class="mode-meta">
+                <span class="mode-code" id="modeCode">MOD // 01</span>
+                <strong id="modeLabel">Funcional geral</strong>
+                <span class="mode-tag" id="modeTag">FORÇA &amp; FÔLEGO</span>
+              </div>
             </div>
+          </div>
         </div>
+      </div>
     </section>
 
-    <section class="sobre" id="sobre">
-        <div class="container">
-            <div class="sobre-content">
-                <div class="sobre-text">
-                    <span class="section-label">Quem Somos</span>
-                    <h2 class="section-title">Centro De Treinamento que Transforma Vidas</h2>
-                    <p class="sobre-description">Foco, Força e Evolução! <strong>No CT GF Soccer</strong>, transformamos o seu potencial em perfomance através de treinos funcionais de alto nível. 
-                    </p>
-                    <p class="sobre-description">O caminho para o próximo nível começa aqui! Disciplina é fazer o que precisa ser feito, mesmo quando não tem vontade. Transforme seu corpo e sua mente no CT GF Soccer. Aqui, cada treino é desafiador, personalizado e feito para você evoluir!</p>
-                <div class="sobre-benefits">
-                    <div class="benefit-item">
-                        <div class="benefit-icon"><i class="fa-solid fa-check"></i></div>
-                        <div>
-                            <h4>Treinos dinâmicos e eficientes</h4>
-                        </div>
-                    </div>
-                    <div class="benefit-item">
-                        <div class="benefit-icon"><i class="fa-solid fa-check"></i></div>
-                        <div>
-                            <h4>Professores especializados</h4>
-                        </div>
-                    </div>
-                    <div class="benefit-item">
-                        <div class="benefit-icon"><i class="fa-solid fa-check"></i></div>
-                        <div>
-                            <h4>Ambiente moderno e motivador</h4>
-                        </div>
-                    </div>
-                </div> 
-                </div>
-            <div class="sobre-image">
-                <div class="image-card">
-                    <img src="./image/gabriel.jpeg" alt="Gabriel">
-                </div>
-                <div class="floating-badge">
-                    <span class="badge-number">64+</span>
-                    <span class="badge-text">Alunos(as) Ativos</span>
-                </div>
+    <!-- HORÁRIOS -->
+    <section class="section" id="horarios">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div>
+            <div class="eyebrow">
+              <span class="eyebrow-mark" aria-hidden="true"></span>
+              <span>Horários</span>
             </div>
+            <h2>Encontre <em>sua turma</em></h2>
+          </div>
+          <p class="section-note">Turmas estruturadas ao longo do dia para manter o padrão técnico de acompanhamento.</p>
         </div>
+
+        <div class="schedule-list" data-reveal>
+          <article class="schedule-row">
+            <div class="schedule-group">
+              <span class="schedule-chip">Manhã · Turma 1</span>
+              <span class="schedule-days">Segunda, quarta e quinta</span>
+            </div>
+            <strong class="schedule-time">05h às 06h</strong>
+            <button type="button" data-book="" data-time="05h às 06h" class="row-cta">
+              <span>Consultar vagas</span>
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            </button>
+          </article>
+
+          <article class="schedule-row">
+            <div class="schedule-group">
+              <span class="schedule-chip">Manhã · Turma 2</span>
+              <span class="schedule-days">Segunda, quarta e quinta</span>
+            </div>
+            <strong class="schedule-time">06h às 07h</strong>
+            <button type="button" data-book="" data-time="06h às 07h" class="row-cta">
+              <span>Consultar vagas</span>
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            </button>
+          </article>
+
+          <article class="schedule-row">
+            <div class="schedule-group">
+              <span class="schedule-chip">Noite</span>
+              <span class="schedule-days">Segunda, quarta e quinta</span>
+            </div>
+            <strong class="schedule-time">19h às 20h</strong>
+            <button type="button" data-book="" data-time="19h às 20h" class="row-cta">
+              <span>Consultar vagas</span>
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            </button>
+          </article>
+
+          <article class="schedule-row">
+            <div class="schedule-group">
+              <span class="schedule-chip schedule-chip--accent">Funcional Soccer</span>
+              <span class="schedule-days">Segunda e quarta</span>
+            </div>
+            <strong class="schedule-time">17h às 18h</strong>
+            <button type="button" data-book="2" data-time="17h às 18h" class="row-cta">
+              <span>Consultar vagas</span>
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            </button>
+          </article>
+
+          <article class="schedule-row">
+            <div class="schedule-group">
+              <span class="schedule-chip">Treino VIP</span>
+              <span class="schedule-days">Agenda individual</span>
+            </div>
+            <strong class="schedule-time">A combinar</strong>
+            <button type="button" data-book="6" data-time="A combinar" class="row-cta">
+              <span>Consultar agenda</span>
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            </button>
+          </article>
         </div>
+      </div>
     </section>
 
-    <section class="certificados-section">
-        <span class="section-label" style="display: block; text-align: center; margin-bottom: calc(var(--spacing) * 3);">Credibilidade</span>
-        <h3 class="section-title" style="text-align: center; margin-bottom: calc(var(--spacing) * 6);">Nossos Certificados</h3>
-
-        <div class="certificados-display">
-            <div class="certificados-grid">
-                <div class="certificado-card">
-                    <div class="certificado-image-wrapper">
-                        <img src="./image/certificados/certificados.jpeg" alt="" class="certificado-img">
-                        <div class="certificado-overlay">
-                            <h4>Master Class Futsal 3.0</h4>
-                            <p>CBFS Academy - 3 horas</p>
-                            <span class="certificado-year">2025</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="certificado-card">
-                    <div class="certificado-image-wrapper">
-                        <img src="./image/certificados/certificado2.jpeg" alt="" class="certificado-img">
-                        <div class="certificado-overlay">
-                            <h4>Master Class Gestão de Equipes no Esporte</h4>
-                            <p>CBFS Academy - 2 horas</p>
-                            <span class="certificado-year">2025</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="certificado-card">
-                    <div class="certificado-image-wrapper">
-                        <img src="./image/certificados/certificado3.jpeg" alt="" class="certificado-img">
-                        <div class="certificado-overlay">
-                            <h4>Congresso Brasileiro de Personal Training</h4>
-                            <p>Citius Exercicio, Nutrição - 10 horas</p>
-                            <span class="certificado-year">2025</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="certificado-card">
-                    <div class="certificado-image-wrapper">
-                        <img src="./image/certificados/certificado4.jpeg" alt="" class="certificado-img">
-                        <div class="certificado-overlay">
-                            <h4>Master Class Tecnico e Gestor de Equipes Vencedoras</h4>
-                            <p>CBFS Academy - 2 horas</p>
-                            <span class="certificado-year">2025</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="certificado-card">
-                    <div class="certificado-image-wrapper">
-                        <img src="./image/certificados/certificado5.jpeg" alt="" class="certificado-img">
-                        <div class="certificado-overlay">
-                            <h4>Master Class Tecnologia - Indicadores de Desempenho aplicados ao Futsal</h4>
-                            <p>CBFS Academy - 2 horas</p>
-                            <span class="certificado-year">2025</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="certificado-card">
-                    <div class="certificado-image-wrapper">
-                        <img src="./image/certificados/certificado6.jpeg" alt="" class="certificado-img">
-                        <div class="certificado-overlay">
-                            <h4>Workshop Treinador de Corrida de Rua</h4>
-                            <p>Workshop - 15 horas</p>
-                            <span class="certificado-year">2025</span>
-                        </div>
-                    </div>
-                </div>
+    <!-- ATLETAS DO CT & CONQUISTAS -->
+    <section class="section section--band" id="atletas">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div>
+            <div class="eyebrow">
+              <span class="eyebrow-mark" aria-hidden="true"></span>
+              <span>Atletas do CT · Conquistas</span>
             </div>
+            <h2>Quem honra <em>essa bandeira</em></h2>
+          </div>
+          <p class="section-note">Disciplina diária que vira resultado nas ruas. Conheça as atletas do CT GF Tubarão que colecionam provas e pódios na região.</p>
         </div>
+
+        <div class="podium-strip" data-reveal>
+          <div class="podium-stat">
+            <span class="podium-num">01º</span>
+            <div class="podium-label">
+              <strong>Lugar na faixa etária</strong>
+              <span>Meia Maratona de Ubá</span>
+            </div>
+          </div>
+          <div class="podium-stat">
+            <span class="podium-num">05º</span>
+            <div class="podium-label">
+              <strong>Lugar geral</strong>
+              <span>Feito histórico da equipe</span>
+            </div>
+          </div>
+          <div class="podium-stat">
+            <span class="podium-num">20+</span>
+            <div class="podium-label">
+              <strong>Corridas com pódio</strong>
+              <span>Consistência prova após prova</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="athletes-grid">
+          <article class="athlete-card" data-reveal>
+            <div class="athlete-media">
+              <img src="assets/atletas/maria-lucia-vidal.jpg" alt="Pôster oficial da atleta Maria Lúcia Vidal com Gabriel Mineiro — 1º lugar na faixa etária na Meia Maratona de Ubá" width="576" height="1024" loading="lazy">
+              <button class="zoom-btn" type="button" data-lightbox="assets/atletas/maria-lucia-vidal.jpg" data-lightbox-caption="Maria Lúcia Vidal — 1º lugar na faixa etária na Meia Maratona de Ubá" aria-label="Ampliar foto de Maria Lúcia Vidal">
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                <span>Ampliar</span>
+              </button>
+            </div>
+
+            <div class="athlete-info">
+              <div class="athlete-meta">
+                <span class="athlete-rank">01 // Destaque em prova</span>
+                <span class="athlete-pill">1º Lugar · Faixa Etária</span>
+              </div>
+              <h3>Maria Lúcia Vidal</h3>
+              <p>Com mais de 15 corridas defendendo o CT GF Tubarão, Maria Lúcia transformou consistência nos treinos em pódio máximo na sua faixa etária na Meia Maratona de Ubá.</p>
+
+              <dl class="athlete-facts">
+                <div>
+                  <dt>Provas com o CT</dt>
+                  <dd>15+ corridas</dd>
+                </div>
+                <div>
+                  <dt>Destaque</dt>
+                  <dd>Meia Maratona de Ubá</dd>
+                </div>
+              </dl>
+
+              <button class="text-link" type="button" data-book="5">
+                <span>Quero treinar para correr</span>
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="athlete-card" data-reveal>
+            <div class="athlete-media">
+              <img src="assets/atletas/atleta-5-geral.jpg" alt="Pôster oficial da atleta do CT GF Tubarão com Gabriel Mineiro — 2 anos de equipe, mais de 20 corridas com pódio em todas e 5º lugar geral" width="576" height="1024" loading="lazy">
+              <button class="zoom-btn" type="button" data-lightbox="assets/atletas/atleta-5-geral.jpg" data-lightbox-caption="Equipe CT GF Tubarão — 2 anos de equipe, mais de 20 corridas com pódio em todas e 5º lugar geral" aria-label="Ampliar foto da atleta 5º lugar geral">
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                <span>Ampliar</span>
+              </button>
+            </div>
+
+            <div class="athlete-info">
+              <div class="athlete-meta">
+                <span class="athlete-rank">02 // Feito histórico</span>
+                <span class="athlete-pill">5º Lugar Geral</span>
+              </div>
+              <h3>Atleta Equipe Tubarão</h3>
+              <p>Em dois anos honrando a bandeira do CT, disputou mais de 20 corridas, subiu ao pódio em todas e alcançou o 5º lugar geral — hoje em plena evolução rumo à meia maratona.</p>
+
+              <dl class="athlete-facts">
+                <div>
+                  <dt>Aproveitamento</dt>
+                  <dd>100% de pódio</dd>
+                </div>
+                <div>
+                  <dt>Trajetória</dt>
+                  <dd>2 anos · 20+ corridas</dd>
+                </div>
+              </dl>
+
+              <button class="text-link" type="button" data-book="5">
+                <span>Quero fazer parte da equipe</span>
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <section id="modalidades" class="modalidades">
-        <div class="container">
-            <div class="modalidades-header">
-                <span class="section-label">Nossas Especialidades</span>
-                <h2 class="section-title">Modalidades do CT G.F</h2>
-                <p class="section-description">Escolha a modalidade que melhor se adapta ao seu objetivo</p>
+    <!-- PATROCINADORES -->
+    <section class="section" id="patrocinadores">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div>
+            <div class="eyebrow">
+              <span class="eyebrow-mark" aria-hidden="true"></span>
+              <span>Patrocinadores &amp; Apoio</span>
             </div>
-
-            
-            <div class="modalidades-grid">
-                <div class="modalidade-card">
-                    <div class="modalidade-logo-container">
-                        <img src="./image/logo.branca.jpg" alt="" class="modalidade-logo">
-                    </div>
-                    <h3>Funcional Soccer</h3>
-                    <p class="modalidade-subtitle">Para Atletas de Alto rendimento</p>
-                    <p class="modalidade-descricao">Treinamento específico para atletas que buscam potencializar sua performance no futebol</p>
-                        <a href="https://wa.me/5532999688766?text=Gostaria%20de%20agendar%20uma%20aula%20experimental%20de%20Funcional%20Soccer" class="btn-modalidade" target="_blank">Agende sua aula experimetal</a>
-                </div>
-
-                <div class="modalidade-card">
-                    <div class="modalidade-logo-container">
-                        <img src="./image/logo.branca.jpg" alt="" class="modalidade-logo">
-                    </div>
-                    <h3>Funcional Masculino</h3>
-                    <p class="modalidade-subtitle">Força e Condicionamento</p>
-                    <p class="modalidade-descricao">Treino completo desenvolvido especificamente para otimizar força e resistência masculina</p>
-                        <a href="https://wa.me/5532999688766?text=Gostaria%20de%20agendar%20uma%20aula%20experimental%20de%20Funcional%20Masculino"class="btn-modalidade" target="_blank">Agende sua aula experimetal</a>
-                </div>
-
-                <div class="modalidade-card">
-                    <div class="modalidade-logo-container">
-                        <img src="./image/logo.branca.jpg" alt="" class="modalidade-logo">
-                    </div>
-                    <h3>Funcional Feminino</h3>
-                    <p class="modalidade-subtitle">Empoderamento e Saúde</p>
-                    <p class="modalidade-descricao">Metodologia exclusiva respeitando as particularidades do corpo feminino</p>
-                        <a href="https://wa.me/5532999688766?text=Gostaria%20de%20agendar%20uma%20aula%20experimental%20de%20Funcional%20Feminino" class="btn-modalidade" target="_blank">Agende sua aula experimetal</a>
-                </div>
-
-                <div class="modalidade-card">
-                    <div class="modalidade-logo-container">
-                        <img src="./image/logo.branca.jpg" alt="" class="modalidade-logo">
-                    </div>
-                    <h3>Funcional Kids</h3>
-                    <p class="modalidade-subtitle">Turma Mista</p>
-                    <p class="modalidade-descricao">Treino divertido e educativo para crianças desenvolverem força, coordenação e confiança</p>
-                        <a href="https://wa.me/5532999688766?text=Gostaria%20de%20agendar%20uma%20aula%20experimental%20de%20Funcional%20Kids"class="btn-modalidade" target="_blank">Agende sua aula experimetal</a>
-                </div>
-
-                <div class="modalidade-card">
-                    <div class="modalidade-logo-container">
-                        <img src="./image/logo.branca.jpg" alt="" class="modalidade-logo">
-                    </div>
-                    <h3>Mentorias de Corrida</h3>
-                    <p class="modalidade-subtitle">Online - 0km até 15km</p>
-                    <p class="modalidade-descricao">Acompanhamento personalizado para iniciantes e atletas em busca de melhor desempenho</p>
-                        <a href="https://wa.me/5532999688766?text=Gostaria%20de%20agendar%20uma%20aula%20experimental%20de%20Mentorias%20de%20Corrida" class="btn-modalidade" target="_blank">Agende sua aula experimetal</a>
-                </div>
-            </div>
+            <h2>Quem fortalece <em>o time</em></h2>
+          </div>
+          <p class="section-note">Empresas e empreendedores que acreditam no esporte, apoiam nossas atletas nas competições e caminham junto com o CT GF Tubarão.</p>
         </div>
+
+        <div class="sponsors-grid" data-reveal>
+          <article class="sponsor-card">
+            <div class="sponsor-stage stage--white">
+              <img src="assets/patrocinadores/manipular.jpg" alt="Manipular — Farmácia de Manipulação" width="977" height="1024" loading="lazy">
+            </div>
+            <div class="sponsor-meta">
+              <strong>Manipular</strong>
+              <span>Farmácia de Manipulação</span>
+            </div>
+          </article>
+
+          <article class="sponsor-card">
+            <div class="sponsor-stage stage--white stage--pad-sm">
+              <img src="assets/patrocinadores/grupo-achei.jpg" alt="Grupo Achei — Achei Digital, Achei Troféus e DecorChic" width="847" height="505" loading="lazy">
+            </div>
+            <div class="sponsor-meta">
+              <strong>Grupo Achei</strong>
+              <span>Comunicação Visual &amp; Troféus</span>
+            </div>
+          </article>
+
+          <article class="sponsor-card">
+            <div class="sponsor-stage stage--black">
+              <img src="assets/patrocinadores/waymaker.jpg" alt="Waymaker" width="615" height="620" loading="lazy">
+            </div>
+            <div class="sponsor-meta">
+              <strong>Waymaker</strong>
+              <span>Parceiro Oficial</span>
+            </div>
+          </article>
+
+          <article class="sponsor-card">
+            <div class="sponsor-stage stage--white">
+              <img src="assets/patrocinadores/zivia-style.jpg" alt="Zivia Style" width="760" height="803" loading="lazy">
+            </div>
+            <div class="sponsor-meta">
+              <strong>Zivia Style</strong>
+              <span>Moda &amp; Estilo</span>
+            </div>
+          </article>
+
+          <article class="sponsor-card">
+            <div class="sponsor-stage stage--tecnopel">
+              <img src="assets/patrocinadores/tecnopel.jpg" alt="Tecnopel — Informática, Papelaria e Presentes em Rio Pomba/MG" width="688" height="569" loading="lazy">
+            </div>
+            <div class="sponsor-meta">
+              <strong>Tecnopel</strong>
+              <span>Informática &amp; Papelaria</span>
+            </div>
+          </article>
+
+          <article class="sponsor-card">
+            <div class="sponsor-stage stage--white">
+              <img src="assets/patrocinadores/nova-moda.jpg" alt="NM Nova Moda" width="828" height="841" loading="lazy">
+            </div>
+            <div class="sponsor-meta">
+              <strong>NM Nova Moda</strong>
+              <span>Moda &amp; Vestuário</span>
+            </div>
+          </article>
+
+          <article class="sponsor-card">
+            <div class="sponsor-stage stage--white stage--pad-sm">
+              <img src="assets/patrocinadores/js-som-luz.jpg" alt="JS Som &amp; Luz" width="784" height="813" loading="lazy">
+            </div>
+            <div class="sponsor-meta">
+              <strong>JS Som &amp; Luz</strong>
+              <span>Eventos &amp; Iluminação</span>
+            </div>
+          </article>
+
+          <article class="sponsor-card">
+            <div class="sponsor-stage stage--sage stage--pad-none">
+              <img src="assets/patrocinadores/yes-perfumes.jpg" alt="YES Perfumes &amp; Cosméticos Multimarcas" width="950" height="265" loading="lazy">
+            </div>
+            <div class="sponsor-meta">
+              <strong>YES Perfumes</strong>
+              <span>Perfumes &amp; Cosméticos</span>
+            </div>
+          </article>
+
+          <article class="sponsor-card">
+            <div class="sponsor-stage stage--mauve stage--pad-none">
+              <img src="assets/patrocinadores/thaynan-ferreira.jpg" alt="Thaynan Ferreira — Consultora de Beleza" width="819" height="1024" loading="lazy">
+            </div>
+            <div class="sponsor-meta">
+              <strong>Thaynan Ferreira</strong>
+              <span>Consultoria de Beleza</span>
+            </div>
+          </article>
+
+          <article class="sponsor-card">
+            <div class="sponsor-stage stage--white stage--crop-udt">
+              <img src="assets/patrocinadores/uni-duni-te.jpg" alt="Uni Duni Tê Personalizados" width="667" height="1024" loading="lazy">
+            </div>
+            <div class="sponsor-meta">
+              <strong>Uni Duni Tê</strong>
+              <span>Personalizados</span>
+            </div>
+          </article>
+
+          <article class="sponsor-card">
+            <div class="sponsor-stage stage--blush stage--pad-none">
+              <img src="assets/patrocinadores/vic-convites.jpg" alt="Vic — Convites Digitais Personalizados" width="500" height="500" loading="lazy">
+            </div>
+            <div class="sponsor-meta">
+              <strong>Vic Convites</strong>
+              <span>Convites Digitais</span>
+            </div>
+          </article>
+
+          <article class="sponsor-card">
+            <div class="sponsor-stage stage--silver stage--pad-none">
+              <img src="assets/patrocinadores/bar-copo-sujo.jpg" alt="Bar Copo Sujo" width="1015" height="1024" loading="lazy">
+            </div>
+            <div class="sponsor-meta">
+              <strong>Bar Copo Sujo</strong>
+              <span>Apoiador do Esporte</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="sponsor-banner" data-reveal>
+          <div>
+            <span class="sponsor-banner-kicker">Parcerias abertas</span>
+            <h3>Leve sua marca aos treinos e pódios com o CT GF Tubarão.</h3>
+            <p>Apoie os atletas da equipe e fortaleça sua presença na comunidade esportiva regional.</p>
+          </div>
+          <a class="btn btn--outline" href="https://wa.me/5532999688766?text=Tenho%20interesse%20em%20patrocinar%20a%20equipe%20Tubar%C3%A3o." target="_blank" rel="noopener">
+            <span>Seja um patrocinador</span>
+            <svg class="btn-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
     </section>
 
-    <section id="patrocinadores" class="patrocinadores">
-        <div class="container">
-            <div class="patrocinadores-header">
-                <span class="section-label">Parceiros de Sucesso</span>
-                <h2 class="section-title">Nossos Patrocinadores</h2>
-                <p class="section-description">Empresas que apoiam o projeto</p>
-            </div>
-            <div class="carousel-wrapper">
-                <button class="carousel-btn carousel-btn-prev" id="carouselPrev"><i class="fa-solid fa-arrow-left"></i></button>
-                <div class="carousel-container">
-                    <div class="carousel-track" id="carouselTrack">
-                        <div class="carousel-slide">
-                            <div class="sponsor-card-content">
-                                <div class="sponsor-image">
-                            <img src="./image/patrocinadores/patro2.jpeg" alt="">
-                        </div>
-                        <div class="sponsor-text">
-                        <h3>Karol Lamas</h3>
-                        <p class="sponsor-branch">Nutrição Esportiva</p>
-                        <p class="sponsor-description">Especialista em nutrição com foco em saúde feminina e performance. Oferece planejamentos nutricionais personalizados para potencializar seus resultados no treino.</p>
-                        <div class="sponsor-social">
-                            <a href="https://www.instagram.com/nutricionistakarollamas?igsh=MTMwYzNxOXdrN3hucA==" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fa-brands fa-instagram"></i></a>
-                            <a href="http://wa.me/5532999003672" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fa-brands fa-whatsapp"></i></a>
-                        </div>
-                        </div>
-                            </div>
-                    </div>
-
-                    <div class="carousel-slide">
-                            <div class="sponsor-card-content">
-                                <div class="sponsor-image">
-                            <img src="./image/patrocinadores/patro1.jpeg" alt="">
-                        </div>
-                        <div class="sponsor-text">
-                        <h3>Barbearia Stillus Vintage</h3>
-                        <p class="sponsor-branch">Barbearia </p>
-                        <p class="sponsor-description">Barbearia especializada em cortes modernos, clássicos, infantil, barba e selagem.</p>
-                        <div class="sponsor-social">
-                            <a href="https://www.instagram.com/stillusvintageoficial?igsh=MWE4c29pemNhd2x2Zg==" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fa-brands fa-instagram"></i></a>
-                            <a href="http://wa.me/5532998429849" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fa-brands fa-whatsapp"></i></a>
-                        </div>
-                        </div>
-                            </div>
-                    </div>
-
-                    <div class="carousel-slide">
-                            <div class="sponsor-card-content">
-                                <div class="sponsor-image">
-                            <img src="./image/patrocinadores/patro3.jpeg" alt="">
-                        </div>
-                        <div class="sponsor-text">
-                        <h3>Uni Duni Tê</h3>
-                        <p class="sponsor-branch">Gráfica & Personalizados </p>
-                        <p class="sponsor-description">Trabalhamos com impressões, encadernação, plastificação, adesivos, tags e cartões, etc..</p>
-                        <div class="sponsor-social">
-                            <a href="https://www.instagram.com/udt_personalizados?igsh=MWE0Z2tpdmJ3ZnJtdg==" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fa-brands fa-instagram"></i></a>
-                            <a href="http://wa.me/5532999593425" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fa-brands fa-whatsapp"></i></a>
-                        </div>
-                        </div>
-                            </div>
-                    </div>
-
-                    <div class="carousel-slide">
-                            <div class="sponsor-card-content">
-                                <div class="sponsor-image">
-                            <img src="./image/patrocinadores/patro4.jpeg" alt="">
-                        </div>
-                        <div class="sponsor-text">
-                        <h3>Lilian Calçados</h3>
-                        <p class="sponsor-branch">Lilian Calçados </p>
-                        <p class="sponsor-description">Multimarcas de calçados e acessórios</p>
-                        <div class="sponsor-social">
-                            <a href="https://www.instagram.com/liliancalcadosrp?igsh=MWhzcnAzdHJ6OHdvaw==" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fa-brands fa-instagram"></i></a>
-                            <a href="http://wa.me/5532988971436" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fa-brands fa-whatsapp"></i></a>
-                        </div>
-                        </div>
-                            </div>
-                    </div>
-
-                    <div class="carousel-slide">
-                            <div class="sponsor-card-content">
-                                <div class="sponsor-image">
-                            <img src="./image/patrocinadores/patro5.jpeg" alt="">
-                        </div>
-                        <div class="sponsor-text">
-                        <h3>Manipular</h3>
-                        <p class="sponsor-branch">Maniplação & Suplementação </p>
-                        <p class="sponsor-description">Fórmulas personalizadas, cométicos, nutrição e suplementos esportivos</p>
-                        <div class="sponsor-social">
-                            <a href="https://www.instagram.com/manipularfm?igsh=b3U4NHA4ZWh3bDlw" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fa-brands fa-instagram"></i></a>
-                            <a href="http://wa.me/5532988020863" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fa-brands fa-whatsapp"></i></a>
-                        </div>
-                        </div>
-                            </div>
-                    </div>
-
-                    <div class="carousel-slide">
-                            <div class="sponsor-card-content">
-                                <div class="sponsor-image">
-                            <img src="./image/patrocinadores/patro6.jpeg" alt="">
-                        </div>
-                        <div class="sponsor-text">
-                        <h3>D' gusta Lanches</h3>
-                        <p class="sponsor-branch">Hot dogs </p>
-                        <p class="sponsor-description">Vendemos Hot dogs & sobremesas</p>
-                        <div class="sponsor-social">
-                            <a href="https://www.instagram.com/dgustalanchesrp?igsh=eDJlNWk3bXFtZXc2" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fa-brands fa-instagram"></i></a>
-                            <a href="http://wa.me/553235712925" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fa-brands fa-whatsapp"></i></a>
-                        </div>
-                        </div>
-                            </div>
-                    </div>
-
-                    <div class="carousel-slide">
-                            <div class="sponsor-card-content">
-                                <div class="sponsor-image">
-                            <img src="./image/patrocinadores/patro7.jpeg" alt="">
-                        </div>
-                        <div class="sponsor-text">
-                        <h3>Case Mania</h3>
-                        <p class="sponsor-branch">Assitência Técnica </p>
-                        <p class="sponsor-description">Vendas de celulares, acessórios para celulares e computadores</p>
-                        <div class="sponsor-social">
-                            <a href="https://www.instagram.com/casemaniariopomba?igsh=MWp4dDJvbHRiaHJyeA==" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fa-brands fa-instagram"></i></a>
-                            <a href="http://wa.me/553299030773" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fa-brands fa-whatsapp"></i></a>
-                        </div>
-                        </div>
-                            </div>
-                    </div>
-
-                    <div class="carousel-slide">
-                            <div class="sponsor-card-content">
-                                <div class="sponsor-image">
-                            <img src="./image/patrocinadores/patro8.jpeg" alt="">
-                        </div>
-                        <div class="sponsor-text">
-                        <h3>Pedro Tonon</h3>
-                        <p class="sponsor-branch">Fisioterapeuta</p>
-                        <p class="sponsor-description">Traumato Ortopedia e esportiva, docência fisioterapia e quiropraxia </p>
-                        <div class="sponsor-social">
-                            <a href="https://www.instagram.com/pedrohtonon?igsh=NDF4YjJ2b3dkcHV6" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fa-brands fa-instagram"></i></a>
-                            <a href="http://wa.me/5532998001104" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fa-brands fa-whatsapp"></i></a>
-                        </div>
-                        </div>
-                            </div>
-                    </div>
-
-                    <div class="carousel-slide">
-                            <div class="sponsor-card-content">
-                                <div class="sponsor-image">
-                            <img src="./image/patrocinadores/patro9.jpeg" alt="">
-                        </div>
-                        <div class="sponsor-text">
-                        <h3>Vick Imaculada</h3>
-                        <p class="sponsor-branch">Convites Digitais & Personalizados</p>
-                        <p class="sponsor-description">Dê o tom da sua festa desde o primeiro clique. Aniversarios, casamento, chá revelação, batizados e formaturas.</p>
-                        <div class="sponsor-social">
-                            <a href="https://www.instagram.com/vick_imaculada?igsh=eGs4bmlwa2s5a3pq" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fa-brands fa-instagram"></i></a>
-                            <a href="http://wa.me/5532998819822" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fa-brands fa-whatsapp"></i></a>
-                        </div>
-                        </div>
-                            </div>
-                    </div>
-
-                    <div class="carousel-slide">
-                            <div class="sponsor-card-content">
-                                <div class="sponsor-image">
-                            <img src="./image/patrocinadores/Gemini_Generated_Image_os1z6aos1z6aos1z.png" alt="">
-                        </div>
-                        <div class="sponsor-text">
-                        <h3>Lucas Coutinho</h3>
-                        <p class="sponsor-branch">Landing Pages & Cards Profissionais & Imagens profissionais com Ia</p>
-                        <p class="sponsor-description">Landing Pages que convertem, cards digitais que impressionam, anuncios que vendem e imagens com ia.</p>
-                        <div class="sponsor-social">
-                            <a href="https://www.instagram.com/lucascoutinho.22?igsh=MTd5aDhhZHZndmM5cw==" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fa-brands fa-instagram"></i></a>
-                            <a href="http://wa.me/5532998079220" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fa-brands fa-whatsapp"></i></a>
-                        </div>
-                        </div>
-                            </div>
-                    </div>
-
-                    <div class="carousel-slide">
-                            <div class="sponsor-card-content">
-                                <div class="sponsor-image">
-                            <img src="./image/patrocinadores/patro10.jpeg" alt="">
-                        </div>
-                        <div class="sponsor-text">
-                        <h3>Zivia Style</h3>
-                        <p class="sponsor-branch">Moda Fitness Feminina</p>
-                        <p class="sponsor-description">Feita por nós, para valorizar o seu melhor. Produção própria</p>
-                        <div class="sponsor-social">
-                            <a href="https://www.instagram.com/ziviastyle?igsh=ZW90dTZzdGphc2d3" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fa-brands fa-instagram"></i></a>
-                            <a href="http://wa.me/5532998257099" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fa-brands fa-whatsapp"></i></a>
-                        </div>
-                        </div>
-                            </div>
-                    </div>
-                        
-                    </div>
-                </div>
-                <button class="carousel-btn carousel-btn-next" id="carouselNext"><i class="fa-solid fa-arrow-right"></i></button>
-            </div>
-            <div class="patrocinadores-cta">
-                <p>Quer fazer parte dessa transformação?</p>
-                <a href="https://wa.me/5532999688766?text=Quero%20ser%20patrocinador%20da%20CT%20G.F!" class="btn-secondary" target="_blank">
-            Torne-se um Patrocinador
-                </a>
-            </div>
+    <!-- CTA FINAL -->
+    <section class="section final-cta">
+      <div class="final-bg" aria-hidden="true">
+        <img src="assets/corrida.jpg" alt="" width="623" height="623" loading="lazy">
+      </div>
+      <div class="wrap final-inner" data-reveal>
+        <div class="eyebrow eyebrow--center">
+          <span class="eyebrow-mark" aria-hidden="true"></span>
+          <span>CT GF Tubarão</span>
         </div>
+        <h2>Vamos <em>treinar?</em></h2>
+        <p>Agende sua aula experimental pelo WhatsApp e descubra a turma ideal para o seu objetivo.</p>
+        <button class="btn btn--primary btn--lg" type="button" data-book="">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21.6 11.8a9.6 9.6 0 0 1-14.2 8.5L2 21.8l1.5-5.2a9.6 9.6 0 1 1 18.1-4.8Z"/><path stroke="none" fill="currentColor" d="M7.3 6.9Q8.5 5.9 9.2 7l1.1 2.4q.2.5-1 1.7 1 2.3 3.9 3.5l1.3-1.5q.4-.3 3.1 1.2c.5.4-.1 2-1 2.6-2.4 1.6-7.5-1.9-9.4-5.3q-1.7-3 0-4.7"/></svg>
+          <span>Agendar aula experimental</span>
+          <svg class="btn-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+        </button>
+      </div>
     </section>
+  </main>
 
-    <section class="planos" id="planos">
-        <div class="container">
-            <div class="planos-header">
-                <span class="section-label">Invista em você</span>
-                <h2 class="section-title">Escolha Seu Plano</h2>
-                <p class="section-description">Opções flexíveis para sua rotina</p>
-            </div>
-            <div class="planos-grid">
-                <div class="plano-card">
-                    <div class="plano-header">
-                        <h3 class="plano-name">Plano Basico</h3>
-                        <p class="plano-tagline">Treino ideal para você começar.</p>
-                    </div>
-                    <div class="plano-price">
-                        <span class="currency">R$</span>
-                        <span class="value">80</span>
-                        <span class="period">/mês</span>
-                    </div>
-                    <ul class="plano-benefits">
-                        <li>1x/por semana</li>
-                        <li>Treinos 100% personalizados</li>
-                        <li>Avaliação física inicial</li>
-                        <li>Treinos em grupo</li>
-                        <li>Suporte via WhatsApp</li>
-                        <li class="destaque">Taxa De inscrição R$ 20,00</li>
-                    </ul>
-                    <a href="//wa.me/5532999688766?text=Quero%20o%20Plano%20Básico!" class="btn-plano" target="_blank">Quero esse plano</a>
-                </div>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#inicio" aria-label="CT GF Tubarão">
+          <img src="assets/logo.jpg" alt="CT GF Tubarão" width="68" height="68">
+        </a>
+        <p>Treinamento funcional, corrida e preparação física acompanhada por Gabriel Mineiro.</p>
+      </div>
 
-                <div class="plano-card plano-destaque">
-                    <div class="plano-badge">Mais Popular</div>
-                    <div class="plano-header">
-                        <h3 class="plano-name">Plano Premium</h3>
-                        <p class="plano-tagline">O favorito dos alunos(as)</p>
-                    </div>
-                    <div class="plano-price">
-                        <span class="currency">R$</span>
-                        <span class="value">100</span>
-                        <span class="period">/mês</span>
-                    </div>
-                    <ul class="plano-benefits">
-                        <li>3x/por semana</li>
-                        <li>Treinos 100% personalizados</li>
-                        <li>Avaliação física inicial</li>
-                        <li>Treinos em grupo</li>
-                        <li>Suporte via WhatsApp</li>
-                        <li class="destaque">Taxa De inscrição R$ 20,00</li>
-                    </ul>
-                    <a href="https://wa.me/5532999688766?text=Quero%20o%20Plano%20Premium!"  class="btn-plano" target="_blank">Quero esse plano</a>
-                </div>
+      <div class="footer-links">
+        <a href="#ct">O CT</a>
+        <a href="#modalidades">Modalidades</a>
+        <a href="#horarios">Horários</a>
+        <a href="#atletas">Atletas</a>
+        <a href="#patrocinadores">Patrocinadores</a>
+      </div>
 
-                <div class="plano-card">
-                    <div class="plano-header">
-                        <h3 class="plano-name">Plano Padrão</h3>
-                        <p class="plano-tagline">Encaixa perfeito em sua rotina</p>
-                    </div>
-                    <div class="plano-price">
-                        <span class="currency">R$</span>
-                        <span class="value">90</span>
-                        <span class="period">/mês</span>
-                    </div>
-                    <ul class="plano-benefits">
-                        <li>2x/por semana</li>
-                        <li>Treinos 100% personalizados</li>
-                        <li>Avaliação física inicial</li>
-                        <li>Treinos em grupo</li>
-                        <li>Suporte via WhatsApp</li>
-                        <li class="destaque">Taxa De inscrição R$ 20,00</li>
-                    </ul>
-                        <a href="https://wa.me/5532999688766?text=Quero%20o%20Plano%20Padrão!"  class="btn-plano" target="_blank">Quero esse plano</a>
-                </div>
-                </div>
-            </div>
+      <div class="footer-contact">
+        <a href="https://wa.me/5532999688766" target="_blank" rel="noopener">(32) 99968-8766</a>
+        <a href="https://wa.me/5532999688766?text=Tenho%20interesse%20em%20patrocinar%20a%20equipe%20Tubar%C3%A3o." target="_blank" rel="noopener">Seja um patrocinador</a>
+        <a class="back-top" href="#inicio">
+          <span>Voltar ao topo</span>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL DE AGENDAMENTO -->
+  <dialog id="bookingDialog" class="modal" aria-labelledby="booking">
+    <div class="modal-card">
+      <button id="close" class="icon-btn modal-close" type="button" aria-label="Fechar">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></svg>
+      </button>
+
+      <div class="eyebrow">
+        <span class="eyebrow-mark" aria-hidden="true"></span>
+        <span>CT GF Tubarão</span>
+      </div>
+      <h2 id="booking">Seu <em>treino</em></h2>
+      <p class="modal-desc">Escolha suas preferências. A equipe confirma a disponibilidade pelo WhatsApp.</p>
+
+      <form class="modal-form" method="dialog">
+        <label class="field">
+          <span class="field-label">Modalidade</span>
+          <select id="mode">
+            <option>Quero uma orientação</option>
+            <option>Funcional geral</option>
+            <option>Funcional feminino</option>
+            <option>Funcional Soccer</option>
+            <option>Funcional Kids</option>
+            <option>Alongamento e mobilidade</option>
+            <option>Preparação para corrida</option>
+            <option>Treino VIP</option>
+          </select>
+        </label>
+
+        <div class="field">
+          <span class="field-label">Horário de preferência</span>
+          <div class="time-chips" id="timeChips" role="radiogroup" aria-label="Horário de preferência"></div>
+          <select id="time" class="sr" tabindex="-1" aria-hidden="true"></select>
         </div>
-    </section>
 
-    <section id="feedbacks" class="feedbacks">
-        <div class="container">
-            <div class="feedbacks-header">
-                <span class="section-label">Histórias de Sucesso</span>
-                <h2 class="section-title">Resultados Reais. Histórias Reais</h2>
-                <p class="section-description">Veja o que nossos alunos têm a dizer</p>
-            </div>
-            <div class="feedbacks-carousel">
-                <div class="feedbacks-track" id="feedbacksTrack">
-                    <div class="feedback-card">
-                        <div class="feedback-header">
-                            <img src="./image/marialuzia.jpeg" alt="" class="feedback-photo">
-                            <div class="feedback-info">
-                                <h4>Maria Lúcia</h4>
-                                <div class="feedback-stars">★★★★★</div>
-                            </div>
-                        </div>
-                        <p class="feedback-text">
-                            Eu Maria Lúcia tenho muito que agradeçer  o CT pelo desenvolvimento na corrida meu tempo deminuil bastante não estou ficando cansada quando fui levei más pessoas pra lá agora estou no lugar certo
-                        </p>
-                        <span class="feedback-tag">Plano Premium</span>
-                    </div>
+        <a class="btn btn--primary modal-submit" id="send" href="https://wa.me/5532999688766" target="_blank" rel="noopener">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21.6 11.8a9.6 9.6 0 0 1-14.2 8.5L2 21.8l1.5-5.2a9.6 9.6 0 1 1 18.1-4.8Z"/><path stroke="none" fill="currentColor" d="M7.3 6.9Q8.5 5.9 9.2 7l1.1 2.4q.2.5-1 1.7 1 2.3 3.9 3.5l1.3-1.5q.4-.3 3.1 1.2c.5.4-.1 2-1 2.6-2.4 1.6-7.5-1.9-9.4-5.3q-1.7-3 0-4.7"/></svg>
+          <span>Continuar no WhatsApp</span>
+          <svg class="btn-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+        </a>
+      </form>
+    </div>
+  </dialog>
 
-                    <div class="feedback-card">
-                        <div class="feedback-header">
-                            <img src="./image/marialuzia.jpeg" alt="" class="feedback-photo">
-                            <div class="feedback-info">
-                                <h4>Letícia</h4>
-                                <div class="feedback-stars">★★★★★</div>
-                            </div>
-                        </div>
-                        <p class="feedback-text">
-                            Eu Letícia 
-                            Sou atleta de corrida do CT a 8 meses , meu desempenho nas corridas só tem evoluindo com os treinos , puxões de orelhas é todo o trabalho é dedicação q nosso professor Gabriel tem com cada atleta do CT, sou muito grata por fazer parte dessa equipe q se tornou uma família... 
-                            Gratidão...
-                        </p>
-                        <span class="feedback-tag">Plano Premium/Mentoria de corrida</span>
-                    </div>
-
-                    <div class="feedback-card">
-                        <div class="feedback-header">
-                            <img src="./image/taciane.jpeg" alt="" class="feedback-photo">
-                            <div class="feedback-info">
-                                <h4>Taciane Costa</h4>
-                                <div class="feedback-stars">★★★★★</div>
-                            </div>
-                        </div>
-                        <p class="feedback-text">
-                            Eu sou a Taciane sou aluna do Ct a um ano me ajudou muito na minha resistência e me ajudou muito na minha ansiedade e me ajudou me defini quando não dar pra mim ir sinto falta de estar lá
-                        </p>
-                        <span class="feedback-tag">Plano Premium</span>
-                    </div>
-
-                    <div class="feedback-card">
-                        <div class="feedback-header">
-                            <img src="./image/rosenay.jpeg" alt="" class="feedback-photo">
-                            <div class="feedback-info">
-                                <h4>Rosenay Corino</h4>
-                                <div class="feedback-stars">★★★★★</div>
-                            </div>
-                        </div>
-                        <p class="feedback-text">
-                            Eu Rosenay Corino 
-                            O treino funcional para mim é terapia,é desafio,é cuidado.A gente cansa,reclama…mas sai leve e com a sensação de dever cumprido.Nesse 1 ano e alguns meses de funcional eu só tenho que agradecer por cada treino desafiador que o Ct soccer me proporcionou
-                        </p>
-                        <span class="feedback-tag">Plano Premium/Atleta Profissional</span>
-                    </div>
-
-                    <div class="feedback-card">
-                        <div class="feedback-header">
-                            <img src="./image/thais.jpeg" alt="" class="feedback-photo">
-                            <div class="feedback-info">
-                                <h4>Thais Corino</h4>
-                                <div class="feedback-stars">★★★★★</div>
-                            </div>
-                        </div>
-                        <p class="feedback-text">
-                            Eu Thais Corino 
-                            Há um pouco mais de uma treinando no CT, eu descrobi muito mais do que força fisica. Foi bom porque me fez emagrecer, ganhar saúde, disciplina e confiança. Não foi fácil, mas foi exatamente isso que me fez evoluir e superar meus limites.
-                        </p>
-                        <span class="feedback-tag">Plano Premium/</span>
-                    </div>
-
-                    <div class="feedback-card">
-                        <div class="feedback-header">
-                            <img src="./image/raiisa.jpeg" alt="" class="feedback-photo">
-                            <div class="feedback-info">
-                                <h4>Rayssa</h4>
-                                <div class="feedback-stars">★★★★★</div>
-                            </div>
-                        </div>
-                        <p class="feedback-text">
-                            Eu sou a Rayssa 
-                            Faz 2 meses que estou fazendo funcional no CT GF Soccer e só tenho coisas boas pra falar!
-                            Sou muito feliz por fazer parte desse time incrível. Os treinos são super animados e ficam ainda melhores por causa da turma maravilhosa, que torna tudo mais divertido e motivador.
-                            É um ambiente de energia boa, parceria, incentivo e muita alegria. Tudo aqui remete a coisas boas, evolução e bem-estar — e isso faz toda a diferença!
-                            Que venham muitos treinos, risadas e conquistas juntos! 
-                        </p>
-                        <span class="feedback-tag">Plano Premium/</span>
-                    </div>
-
-                    <div class="feedback-card">
-                        <div class="feedback-header">
-                            <img src="" alt="" class="feedback-photo">
-                            <div class="feedback-info">
-                                <h4>Eliane</h4>
-                                <div class="feedback-stars">★★★★★</div>
-                            </div>
-                        </div>
-                        <p class="feedback-text">
-                            Eu sou a Eliane 
-                            Oi, Boa noite!
-                            Hoje encerramos os treinos de 2025, com muita alegria. O CT para mim foi muito bom e produtivo. 
-                        </p>
-                        <span class="feedback-tag">Plano Premium/</span>
-                    </div>
-                </div>
-            </div>
-            <div class="feedbacks-controls">
-                <button class="feedback-control" id="feedbackPrev">‹</button>
-                <div class="feedback-dots" id="feedbackDots"></div>
-                <button class="feedback-control" id="feedbackNext">›</button>
-            </div>
-        </div>
-    </section>
-
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-brand">
-                    <img src="./image/logo.branca.jpg" alt="" class="footer-logo">
-                    <p>Treino funcional de alta performance para transformar seu corpo e sua mente.</p>
-                </div>
-                <div class="footer-links">
-                    <h4>Links rápidos</h4>
-                    <ul>
-                        <li><a href="#hero">Início</a></li>
-                        <li><a href="#sobre">Sobre</a></li>
-                        <li><a href="#modalidades">Modalidades</a></li>
-                        <li><a href="#planos">Planos</a></li>
-                        <li><a href="#feedbacks">Feedbacks</a></li>
-                    </ul>
-                </div>
-                <div class="footer-contact">
-                    <h4>Contato</h4>
-                    <p><a href="https://wa.me/5532999688766?text=Quero%20mais%20informações!"><i class="fa-brands fa-whatsapp"></i></a></p>
-                    <p><a href="https://www.instagram.com/ct.gfsoccerrp?igsh=MXRoc3pjZ2t5dDJhaA==" target="_blank"><i class="fa-brands fa-instagram"></i></a></p>
-                    <p></p>
-                </div>
-                <div class="footer-cta">
-                    <h4>Comece Agora</h4>
-                    <a href="https://wa.me/5532999688766?text=Quero%20mais%20informações!" class="btn-footer" target="_blank">
-                        Fale Conosco
-                    </a>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2024 CT G.F - Todos os direitos reservados</p>
-            </div>
-        </div>
-    </footer>
-    <script type="module" src="./js/main.js"></script>
+  <!-- LIGHTBOX ATLETAS -->
+  <dialog id="lightboxDialog" class="lightbox" aria-label="Visualização ampliada da atleta">
+    <div class="lightbox-frame">
+      <button id="closeLightbox" class="icon-btn lightbox-close" type="button" aria-label="Fechar visualização">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></svg>
+      </button>
+      <img id="lightboxImg" src="" alt="">
+      <p id="lightboxCaption" class="lightbox-caption"></p>
+    </div>
+  </dialog>
 </body>
 </html>
