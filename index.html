@@ -25,6 +25,7 @@
       <nav id="nav" aria-label="Principal">
         <span class="nav-indicator" aria-hidden="true"></span>
         <a href="#inicio" class="active" aria-current="location">Início</a>
+        <a href="#aulao">1º Aulão</a>
         <a href="#ct">O CT</a>
         <a href="#modalidades">Modalidades</a>
         <a href="#horarios">Horários</a>
@@ -140,6 +141,96 @@
         </div>
       </div>
     </div>
+
+    <!-- 1º AULÃO DO CT -->
+    <section class="section section--band aulao-section" id="aulao">
+      <div class="wrap aulao-grid">
+        <div class="aulao-copy" data-reveal>
+          <div class="eyebrow">
+            <span class="eyebrow-mark" aria-hidden="true"></span>
+            <span>Evento Especial · 1º Aulão CT GF Tubarão</span>
+          </div>
+
+          <h2>Treino, dança<br>e <em>DJ ao vivo.</em></h2>
+
+          <p class="lead">O 1º Aulão do CT GF Tubarão parou a galera: circuito funcional em grupo, aula de dança contagiante e o som ao vivo do <strong>DJ Yuri Gomes</strong> transformando o treino em uma verdadeira experiência.</p>
+
+          <ul class="aulao-highlights">
+            <li>
+              <span class="hl-num">01</span>
+              <div>
+                <strong>Treino Funcional Coletivo</strong>
+                <span>Intensidade, técnica e espírito de equipe com Gabriel Mineiro e professores.</span>
+              </div>
+            </li>
+            <li>
+              <span class="hl-num">02</span>
+              <div>
+                <strong>Aula de Dança</strong>
+                <span>Ritmo, energia lá em cima e movimento aberto para todos os níveis.</span>
+              </div>
+            </li>
+            <li>
+              <span class="hl-num">03</span>
+              <div>
+                <strong>DJ Yuri Gomes ao Vivo</strong>
+                <span>Trilha exclusiva na pick-up puxando o ritmo do aquecimento ao último bloco.</span>
+              </div>
+            </li>
+          </ul>
+
+          <div class="aulao-next">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span>O 2º Aulão já tem data marcada — garanta sua vaga com a equipe.</span>
+          </div>
+
+          <div class="actions aulao-actions">
+            <a class="btn btn--primary" href="https://wa.me/5532999688766?text=Ol%C3%A1%2C%20equipe%20CT%20GF%20Tubar%C3%A3o!%20Vi%20o%20v%C3%ADdeo%20do%201%C2%BA%20Aul%C3%A3o%20e%20quero%20saber%20sobre%20o%20pr%C3%B3ximo%20aul%C3%A3o." target="_blank" rel="noopener">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21.6 11.8a9.6 9.6 0 0 1-14.2 8.5L2 21.8l1.5-5.2a9.6 9.6 0 1 1 18.1-4.8Z"/><path stroke="none" fill="currentColor" d="M7.3 6.9Q8.5 5.9 9.2 7l1.1 2.4q.2.5-1 1.7 1 2.3 3.9 3.5l1.3-1.5q.4-.3 3.1 1.2c.5.4-.1 2-1 2.6-2.4 1.6-7.5-1.9-9.4-5.3q-1.7-3 0-4.7"/></svg>
+              <span>Quero ir no próximo aulão</span>
+              <svg class="btn-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            </a>
+            <button class="btn btn--outline" type="button" id="aulaoSoundCta">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M11 5 6 9H2v6h4l5 4V5Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg>
+              <span>Assistir com som</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="aulao-media-col" data-reveal="clip">
+          <div class="video-glow" aria-hidden="true"></div>
+          <div class="video-stage" id="aulaoStage">
+            <video id="aulaoVideo" src="assets/aulao.mp4" playsinline loop muted preload="metadata" aria-label="Vídeo do 1º Aulão do CT GF Tubarão com aula de dança e DJ Yuri Gomes"></video>
+
+            <div class="video-top-pill">
+              <span class="badge-dot" aria-hidden="true"></span>
+              <span>1º Aulão · DJ Yuri Gomes</span>
+            </div>
+
+            <div class="video-controls">
+              <button class="video-ctrl-btn" type="button" id="aulaoPlayBtn" aria-label="Pausar vídeo">
+                <svg class="icon-play" aria-hidden="true" viewBox="0 0 24 24"><polygon points="6 4 20 12 6 20 6 4" fill="currentColor" stroke="none"/></svg>
+                <svg class="icon-pause" aria-hidden="true" viewBox="0 0 24 24"><rect x="6" y="4" width="4" height="16" rx="1" fill="currentColor" stroke="none"/><rect x="14" y="4" width="4" height="16" rx="1" fill="currentColor" stroke="none"/></svg>
+              </button>
+
+              <div class="video-progress" id="aulaoProgress" role="slider" aria-label="Progresso do vídeo" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0">
+                <i id="aulaoProgressBar"></i>
+              </div>
+
+              <button class="video-sound-pill" type="button" id="aulaoMuteBtn" aria-label="Ativar som">
+                <svg class="icon-muted" aria-hidden="true" viewBox="0 0 24 24"><path d="M11 5 6 9H2v6h4l5 4V5Z"/><path d="m22 9-6 6m0-6 6 6"/></svg>
+                <svg class="icon-sound" aria-hidden="true" viewBox="0 0 24 24"><path d="M11 5 6 9H2v6h4l5 4V5Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>
+                <span id="aulaoMuteLabel">Som</span>
+              </button>
+
+              <button class="video-ctrl-btn" type="button" id="aulaoFullBtn" aria-label="Tela cheia">
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <!-- O CT -->
     <section class="section" id="ct">
@@ -557,126 +648,239 @@
           <p class="section-note">Empresas e empreendedores que acreditam no esporte, apoiam nossas atletas nas competições e caminham junto com o CT GF Tubarão.</p>
         </div>
 
-        <div class="sponsors-grid" data-reveal>
-          <article class="sponsor-card">
-            <div class="sponsor-stage stage--white">
-              <img src="assets/patrocinadores/manipular.jpg" alt="Manipular — Farmácia de Manipulação" width="977" height="1024" loading="lazy">
-            </div>
-            <div class="sponsor-meta">
-              <strong>Manipular</strong>
-              <span>Farmácia de Manipulação</span>
-            </div>
-          </article>
+        <!-- TIER MASTER -->
+        <div class="sponsors-tier sponsors-tier--master" data-reveal>
+          <div class="master-halo" aria-hidden="true"></div>
+          <div class="tier-head tier-head--master">
+            <span class="tier-badge tier-badge--master">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m12 2 2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3l-6.1 3.3 1.4-6.8-5.1-4.7 6.9-.8L12 2Z"/></svg>
+              <span>Patrocinadores Master</span>
+            </span>
+            <span class="tier-line tier-line--accent" aria-hidden="true"></span>
+            <span class="tier-count">Principais parceiros do CT</span>
+          </div>
 
-          <article class="sponsor-card">
-            <div class="sponsor-stage stage--white stage--pad-sm">
-              <img src="assets/patrocinadores/grupo-achei.jpg" alt="Grupo Achei — Achei Digital, Achei Troféus e DecorChic" width="847" height="505" loading="lazy">
-            </div>
-            <div class="sponsor-meta">
-              <strong>Grupo Achei</strong>
-              <span>Comunicação Visual &amp; Troféus</span>
-            </div>
-          </article>
+          <div class="masters-grid" id="mastersGrid">
+            <article class="sponsor-card sponsor-card--master" data-spotlight>
+              <span class="master-ribbon">Master · 01</span>
+              <div class="sponsor-stage sponsor-stage--master stage--white">
+                <img src="assets/patrocinadores/manipular.jpg" alt="Manipular — Farmácia de Manipulação (Patrocinador Master)" width="977" height="1024" loading="lazy">
+              </div>
+              <div class="sponsor-meta sponsor-meta--master">
+                <div>
+                  <strong>Manipular</strong>
+                  <span>Farmácia de Manipulação</span>
+                </div>
+                <span class="master-pill">Patrocinador Master</span>
+              </div>
+            </article>
 
-          <article class="sponsor-card">
-            <div class="sponsor-stage stage--black">
-              <img src="assets/patrocinadores/waymaker.jpg" alt="Waymaker" width="615" height="620" loading="lazy">
-            </div>
-            <div class="sponsor-meta">
-              <strong>Waymaker</strong>
-              <span>Parceiro Oficial</span>
-            </div>
-          </article>
+            <article class="sponsor-card sponsor-card--master" data-spotlight>
+              <span class="master-ribbon">Master · 02</span>
+              <div class="sponsor-stage sponsor-stage--master stage--cream">
+                <img src="assets/patrocinadores/vb-agencia-marketing.jpg" alt="VB Agência de Marketing (Patrocinador Master)" width="1254" height="1254" loading="lazy">
+              </div>
+              <div class="sponsor-meta sponsor-meta--master">
+                <div>
+                  <strong>VB Agência de Marketing</strong>
+                  <span>Estratégia &amp; Comunicação</span>
+                </div>
+                <span class="master-pill">Patrocinador Master</span>
+              </div>
+            </article>
 
-          <article class="sponsor-card">
-            <div class="sponsor-stage stage--white">
-              <img src="assets/patrocinadores/zivia-style.jpg" alt="Zivia Style" width="760" height="803" loading="lazy">
-            </div>
-            <div class="sponsor-meta">
-              <strong>Zivia Style</strong>
-              <span>Moda &amp; Estilo</span>
-            </div>
-          </article>
+            <!-- Substituir o emblema por <img src="assets/patrocinadores/pantanal.jpg" ...> quando enviar a logo oficial -->
+            <article class="sponsor-card sponsor-card--master" data-spotlight>
+              <span class="master-ribbon">Master · 03</span>
+              <div class="sponsor-stage sponsor-stage--master stage--pantanal">
+                <div class="brand-wordmark brand-wordmark--pantanal" role="img" aria-label="Pantanal — Patrocinador Master">
+                  <span class="wm-kicker">Parceiro Master</span>
+                  <span class="wm-title">PANTANAL</span>
+                  <span class="wm-rule" aria-hidden="true"></span>
+                </div>
+              </div>
+              <div class="sponsor-meta sponsor-meta--master">
+                <div>
+                  <strong>Pantanal</strong>
+                  <span>Patrocinador Oficial</span>
+                </div>
+                <span class="master-pill">Patrocinador Master</span>
+              </div>
+            </article>
 
-          <article class="sponsor-card">
-            <div class="sponsor-stage stage--tecnopel">
-              <img src="assets/patrocinadores/tecnopel.jpg" alt="Tecnopel — Informática, Papelaria e Presentes em Rio Pomba/MG" width="688" height="569" loading="lazy">
-            </div>
-            <div class="sponsor-meta">
-              <strong>Tecnopel</strong>
-              <span>Informática &amp; Papelaria</span>
-            </div>
-          </article>
+            <!-- Substituir o emblema por <img src="assets/patrocinadores/dg-suplementos.jpg" ...> quando enviar a logo oficial -->
+            <article class="sponsor-card sponsor-card--master" data-spotlight>
+              <span class="master-ribbon">Master · 04</span>
+              <div class="sponsor-stage sponsor-stage--master stage--dg">
+                <div class="brand-wordmark brand-wordmark--dg" role="img" aria-label="DG Suplementos — Patrocinador Master">
+                  <span class="dg-badge">DG</span>
+                  <span class="dg-text">SUPLEMENTOS</span>
+                </div>
+              </div>
+              <div class="sponsor-meta sponsor-meta--master">
+                <div>
+                  <strong>DG Suplementos</strong>
+                  <span>Suplementação Esportiva</span>
+                </div>
+                <span class="master-pill">Patrocinador Master</span>
+              </div>
+            </article>
+          </div>
+        </div>
 
-          <article class="sponsor-card">
-            <div class="sponsor-stage stage--white">
-              <img src="assets/patrocinadores/nova-moda.jpg" alt="NM Nova Moda" width="828" height="841" loading="lazy">
-            </div>
-            <div class="sponsor-meta">
-              <strong>NM Nova Moda</strong>
-              <span>Moda &amp; Vestuário</span>
-            </div>
-          </article>
+        <!-- TIER APOIADORES — CARROSSEL CINEMATOGRÁFICO -->
+        <div class="sponsors-tier sponsors-tier--supporters" data-reveal>
+          <div class="tier-head">
+            <span class="tier-label">Apoiadores Oficiais</span>
+            <span class="tier-line" aria-hidden="true"></span>
+            <span class="tier-count">11 parceiros em destaque</span>
+          </div>
 
-          <article class="sponsor-card">
-            <div class="sponsor-stage stage--white stage--pad-sm">
-              <img src="assets/patrocinadores/js-som-luz.jpg" alt="JS Som &amp; Luz" width="784" height="813" loading="lazy">
-            </div>
-            <div class="sponsor-meta">
-              <strong>JS Som &amp; Luz</strong>
-              <span>Eventos &amp; Iluminação</span>
-            </div>
-          </article>
+          <div class="cinema-carousel" id="sponsorsCarousel" aria-roledescription="carousel" aria-label="Carrossel de patrocinadores apoiadores do CT GF Tubarão">
+            <div class="cinema-glow" aria-hidden="true"></div>
 
-          <article class="sponsor-card">
-            <div class="sponsor-stage stage--sage stage--pad-none">
-              <img src="assets/patrocinadores/yes-perfumes.jpg" alt="YES Perfumes &amp; Cosméticos Multimarcas" width="950" height="265" loading="lazy">
-            </div>
-            <div class="sponsor-meta">
-              <strong>YES Perfumes</strong>
-              <span>Perfumes &amp; Cosméticos</span>
-            </div>
-          </article>
+            <div class="cinema-viewport" id="cinemaViewport" tabindex="0">
+              <div class="cinema-track" id="cinemaTrack">
+                <article class="sponsor-card cinema-slide" data-name="Grupo Achei" data-role="Comunicação Visual &amp; Troféus">
+                  <div class="sponsor-stage stage--white">
+                    <img src="assets/patrocinadores/grupo-achei.jpg" alt="Grupo Achei — Achei Digital, Achei Troféus e DecorChic" width="847" height="505" loading="lazy">
+                  </div>
+                  <div class="sponsor-meta">
+                    <strong>Grupo Achei</strong>
+                    <span>Comunicação Visual &amp; Troféus</span>
+                  </div>
+                </article>
 
-          <article class="sponsor-card">
-            <div class="sponsor-stage stage--mauve stage--pad-none">
-              <img src="assets/patrocinadores/thaynan-ferreira.jpg" alt="Thaynan Ferreira — Consultora de Beleza" width="819" height="1024" loading="lazy">
-            </div>
-            <div class="sponsor-meta">
-              <strong>Thaynan Ferreira</strong>
-              <span>Consultoria de Beleza</span>
-            </div>
-          </article>
+                <article class="sponsor-card cinema-slide" data-name="Waymaker" data-role="Parceiro Oficial">
+                  <div class="sponsor-stage stage--black">
+                    <img src="assets/patrocinadores/waymaker.jpg" alt="Waymaker" width="615" height="620" loading="lazy">
+                  </div>
+                  <div class="sponsor-meta">
+                    <strong>Waymaker</strong>
+                    <span>Parceiro Oficial</span>
+                  </div>
+                </article>
 
-          <article class="sponsor-card">
-            <div class="sponsor-stage stage--white stage--crop-udt">
-              <img src="assets/patrocinadores/uni-duni-te.jpg" alt="Uni Duni Tê Personalizados" width="667" height="1024" loading="lazy">
-            </div>
-            <div class="sponsor-meta">
-              <strong>Uni Duni Tê</strong>
-              <span>Personalizados</span>
-            </div>
-          </article>
+                <article class="sponsor-card cinema-slide" data-name="Zivia Style" data-role="Moda &amp; Estilo">
+                  <div class="sponsor-stage stage--white">
+                    <img src="assets/patrocinadores/zivia-style.jpg" alt="Zivia Style" width="760" height="803" loading="lazy">
+                  </div>
+                  <div class="sponsor-meta">
+                    <strong>Zivia Style</strong>
+                    <span>Moda &amp; Estilo</span>
+                  </div>
+                </article>
 
-          <article class="sponsor-card">
-            <div class="sponsor-stage stage--blush stage--pad-none">
-              <img src="assets/patrocinadores/vic-convites.jpg" alt="Vic — Convites Digitais Personalizados" width="500" height="500" loading="lazy">
-            </div>
-            <div class="sponsor-meta">
-              <strong>Vic Convites</strong>
-              <span>Convites Digitais</span>
-            </div>
-          </article>
+                <article class="sponsor-card cinema-slide" data-name="Tecnopel" data-role="Informática &amp; Papelaria">
+                  <div class="sponsor-stage stage--tecnopel">
+                    <img src="assets/patrocinadores/tecnopel.jpg" alt="Tecnopel — Informática, Papelaria e Presentes em Rio Pomba/MG" width="688" height="569" loading="lazy">
+                  </div>
+                  <div class="sponsor-meta">
+                    <strong>Tecnopel</strong>
+                    <span>Informática &amp; Papelaria</span>
+                  </div>
+                </article>
 
-          <article class="sponsor-card">
-            <div class="sponsor-stage stage--silver stage--pad-none">
-              <img src="assets/patrocinadores/bar-copo-sujo.jpg" alt="Bar Copo Sujo" width="1015" height="1024" loading="lazy">
+                <article class="sponsor-card cinema-slide" data-name="NM Nova Moda" data-role="Moda &amp; Vestuário">
+                  <div class="sponsor-stage stage--white">
+                    <img src="assets/patrocinadores/nova-moda.jpg" alt="NM Nova Moda" width="828" height="841" loading="lazy">
+                  </div>
+                  <div class="sponsor-meta">
+                    <strong>NM Nova Moda</strong>
+                    <span>Moda &amp; Vestuário</span>
+                  </div>
+                </article>
+
+                <article class="sponsor-card cinema-slide" data-name="JS Som &amp; Luz" data-role="Eventos &amp; Iluminação">
+                  <div class="sponsor-stage stage--white">
+                    <img src="assets/patrocinadores/js-som-luz.jpg" alt="JS Som &amp; Luz" width="784" height="813" loading="lazy">
+                  </div>
+                  <div class="sponsor-meta">
+                    <strong>JS Som &amp; Luz</strong>
+                    <span>Eventos &amp; Iluminação</span>
+                  </div>
+                </article>
+
+                <article class="sponsor-card cinema-slide" data-name="YES Perfumes" data-role="Perfumes &amp; Cosméticos">
+                  <div class="sponsor-stage stage--sage stage--pad-sm">
+                    <img src="assets/patrocinadores/yes-perfumes.jpg" alt="YES Perfumes &amp; Cosméticos Multimarcas" width="950" height="265" loading="lazy">
+                  </div>
+                  <div class="sponsor-meta">
+                    <strong>YES Perfumes</strong>
+                    <span>Perfumes &amp; Cosméticos</span>
+                  </div>
+                </article>
+
+                <article class="sponsor-card cinema-slide" data-name="Thaynan Ferreira" data-role="Consultoria de Beleza">
+                  <div class="sponsor-stage stage--mauve stage--pad-none">
+                    <img src="assets/patrocinadores/thaynan-ferreira.jpg" alt="Thaynan Ferreira — Consultora de Beleza" width="819" height="1024" loading="lazy">
+                  </div>
+                  <div class="sponsor-meta">
+                    <strong>Thaynan Ferreira</strong>
+                    <span>Consultoria de Beleza</span>
+                  </div>
+                </article>
+
+                <article class="sponsor-card cinema-slide" data-name="Uni Duni Tê" data-role="Personalizados">
+                  <div class="sponsor-stage stage--white stage--crop-udt">
+                    <img src="assets/patrocinadores/uni-duni-te.jpg" alt="Uni Duni Tê Personalizados" width="667" height="1024" loading="lazy">
+                  </div>
+                  <div class="sponsor-meta">
+                    <strong>Uni Duni Tê</strong>
+                    <span>Personalizados</span>
+                  </div>
+                </article>
+
+                <article class="sponsor-card cinema-slide" data-name="Vic Convites" data-role="Convites Digitais">
+                  <div class="sponsor-stage stage--blush stage--pad-sm">
+                    <img src="assets/patrocinadores/vic-convites.jpg" alt="Vic — Convites Digitais Personalizados" width="500" height="500" loading="lazy">
+                  </div>
+                  <div class="sponsor-meta">
+                    <strong>Vic Convites</strong>
+                    <span>Convites Digitais</span>
+                  </div>
+                </article>
+
+                <article class="sponsor-card cinema-slide" data-name="Bar Copo Sujo" data-role="Apoiador do Esporte">
+                  <div class="sponsor-stage stage--silver stage--pad-none">
+                    <img src="assets/patrocinadores/bar-copo-sujo.jpg" alt="Bar Copo Sujo" width="1015" height="1024" loading="lazy">
+                  </div>
+                  <div class="sponsor-meta">
+                    <strong>Bar Copo Sujo</strong>
+                    <span>Apoiador do Esporte</span>
+                  </div>
+                </article>
+              </div>
             </div>
-            <div class="sponsor-meta">
-              <strong>Bar Copo Sujo</strong>
-              <span>Apoiador do Esporte</span>
+
+            <div class="cinema-hud">
+              <div class="cinema-controls">
+                <button class="icon-btn" type="button" id="cinemaPrev" aria-label="Patrocinador anterior">
+                  <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg>
+                </button>
+                <button class="icon-btn" type="button" id="cinemaNext" aria-label="Próximo patrocinador">
+                  <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg>
+                </button>
+              </div>
+
+              <div class="cinema-status">
+                <div class="cinema-counter">
+                  <strong id="cinemaIndex">01</strong>
+                  <span>/</span>
+                  <span id="cinemaTotal">11</span>
+                </div>
+                <div class="cinema-bar" aria-hidden="true">
+                  <i id="cinemaProgress"></i>
+                </div>
+                <div class="cinema-active-info">
+                  <strong id="cinemaActiveName">Grupo Achei</strong>
+                  <span id="cinemaActiveRole">Comunicação Visual &amp; Troféus</span>
+                </div>
+              </div>
+
+              <div class="cinema-dots" id="cinemaDots" role="tablist" aria-label="Selecionar patrocinador"></div>
             </div>
-          </article>
+          </div>
         </div>
 
         <div class="sponsor-banner" data-reveal>
@@ -724,6 +928,7 @@
       </div>
 
       <div class="footer-links">
+        <a href="#aulao">1º Aulão</a>
         <a href="#ct">O CT</a>
         <a href="#modalidades">Modalidades</a>
         <a href="#horarios">Horários</a>
